@@ -1,3 +1,4 @@
+
 {
   entities: {
     users: {
@@ -20,14 +21,30 @@
         title: "blender",
         description: "cool blender",
         quantity: 10,
-        price: $50,
+        price: 50,
       },
       2: {
         id: 2,
         title: "blanket",
         description: "cool blanket",
         quantity: 10,
-        price: $30,
+        price: 30,
+      }
+    },
+     reviews: {
+      1: {
+        id: 1,
+        title: "Best Blender Ever",
+        body: "Best purchase i've made",
+        stars: 5,
+        user_id: 5,
+      },
+      2: {
+        id: 2,
+        title: "blanket",
+        description: "cool blanket",
+        quantity: 10,
+        price: 30,
       }
     },
     carts: {
@@ -38,5 +55,12 @@
       2: {
         id: 2,
         user_id: 2,
+      }
+     },
+      session: {
+          currentUser: 42
       },
-    },
+      errors: {
+          session: ["Password is too short"]
+      },
+    }
