@@ -24,14 +24,11 @@
 |quantity|integer|not null|
 |price|integer|not null, unique|
 |user_id|integer|not null, unique|
-|cart_id|integer|not null, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
 * index on user_id
-* index on cart_id
 * user_id references user
-* cart_id references cart
 
 ## Cart
 
@@ -44,4 +41,32 @@
 
 * index on user_id
 * user_id references user
+
+## Cart and Product Join's Table
+
+|column name|data type|details|
+|-----------|---------|-------|
+|product_id|integer|not null, primary key|
+|cart_id|integer|not null, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+
+
+## Reviews
+
+|column name|data type|details|
+|-----------|---------|-------|
+|id|integer|not null, primary key|
+|title|string|not null, indexed, unique|
+|body|string|not null, unique|
+|user_id|integer|not null, unique|
+|product_id|integer|not null, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+* index on user_id
+* index on product_id
+* user_id references user who wrote the review
+* product_id references the product you're writing the review for
 
