@@ -19,10 +19,10 @@
 |column name|data type|details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
-|title|string|not null, indexed, unique|
-|description|string|not null, unique|
+|title|string|not null|
+|description|string|not null|
 |quantity|integer|not null|
-|price|integer|not null, unique|
+|price|integer|not null|
 |user_id|integer|not null, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
@@ -58,10 +58,11 @@
 |column name|data type|details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
-|title|string|not null, indexed, unique|
-|body|string|not null, unique|
-|user_id|integer|not null, unique|
-|product_id|integer|not null, unique|
+|title|string|not null|
+|body|string|not null|
+|stars|integer|not null|
+|user_id|integer|not null, index, unique|
+|product_id|integer|not null, index, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
