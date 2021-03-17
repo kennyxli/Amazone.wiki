@@ -12,13 +12,12 @@ Product
 
 Review
 * GET /api/products/:productId/reviews - Get all reviews for specific product
-* GET /api/products/:productId/reviews/:reviewId - Get specific review for specific product
+* GET /api/reviews/:reviewId - Get specific review for specific product
 * POST /api/products/:productId/reviews - Create a review for specific product
-* DELETE /api/products/:productId/reviews/:reviewId - Delete a review for specific product
-* PATCH /api/products/:productId/reviews/:reviewId - edit specific review for specific product
+* DELETE /api/reviews/:reviewId - Delete a review for specific product
+* PATCH /api/reviews/:reviewId - edit specific review for specific product
 
 Cart 
-* GET /api/carts - Get user's checkout cart
 * PATCH /api/carts/cartId - Edit your own cart
-
+* DELETE /api/carts/cartId - Zero out my cart 
 
