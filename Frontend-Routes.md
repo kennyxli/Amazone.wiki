@@ -1,13 +1,12 @@
 * /
   *  ProductIndex
-* /Signin
+* /login
   *  SessionForm
-* /Signup
+* /signup
   *  SessionForm
-* /Product/:productId
+* /product/:productId
   *  ProductShow
-* /Cart/:cartId
+* /cart/:cartId
   *  CartShow
-* /User/:userId
-  *  ProfileComponent
+
 
