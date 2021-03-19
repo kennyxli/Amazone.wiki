@@ -21,14 +21,14 @@
         title: "blender",
         description: "cool blender",
         quantity: 10,
-        price: 50,
+        price: 5000,
       },
       2: {
         id: 2,
         title: "blanket",
         description: "cool blanket",
         quantity: 10,
-        price: 30,
+        price: 3000,
       }
     },
      reviews: {
