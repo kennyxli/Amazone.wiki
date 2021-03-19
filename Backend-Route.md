@@ -16,7 +16,10 @@ Review
 * DELETE /api/reviews/:reviewId - Delete a review for specific product
 * PATCH /api/reviews/:reviewId - edit specific review for specific product
 
-Cart 
-* PATCH /api/carts/cartId - Edit your own cart
-* DELETE /api/carts/cartId - Zero out my cart 
+CartItem 
+* PATCH /api/carts - Edit your own cart
+* DELETE /api/carts - Zero out my cart
+* POST /api/carts/:productId
+* PATCH /api/carts/:productId
+* DELETE /api/carts/:productId
 
