@@ -12,7 +12,6 @@ Product
 
 Review
 * GET /api/products/:productId/reviews - Get all reviews for specific product
-* GET /api/reviews/:reviewId - Get specific review for specific product
 * POST /api/products/:productId/reviews - Create a review for specific product
 * DELETE /api/reviews/:reviewId - Delete a review for specific product
 * PATCH /api/reviews/:reviewId - edit specific review for specific product
