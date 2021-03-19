@@ -6,7 +6,7 @@
   *  SessionForm
 * /product/:productId
   *  ProductShow
-* /cart/:cartId
+* /cart
   *  CartShow
 
 
