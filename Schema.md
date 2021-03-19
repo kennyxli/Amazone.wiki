@@ -21,12 +21,12 @@
 |id|integer|not null, primary key|
 |title|string|not null|
 |description|string|not null|
-|quantity|integer|not null|
 |price|integer|not null|
 |user_id|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
+* price is in cents
 * index on title
 * index on user_id
 * user_id references user
@@ -38,7 +38,7 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null|
 |product_id|integer|not null|
-|quantity| integer|
+|quantity| integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -46,17 +46,6 @@
 * index on product_id
 * index on user_id
 * user_id references user
-
-## Cart and Product Join's Table
-
-|column name|data type|details|
-|-----------|---------|-------|
-|product_id|integer|not null, primary key|
-|cart_id|integer|not null, unique|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-
 
 ## Reviews
 
