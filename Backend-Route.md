@@ -18,7 +18,8 @@ Review
 
 CartItem 
 * DELETE /api/carts - Zero out my cart
-* POST /api/carts/:productId
-* PATCH /api/carts/:productId
-* DELETE /api/carts/:productId
+* POST /api/carts/:productId - add item to cart
+* PATCH /api/carts/:productId - updates quantity in cart
+* DELETE /api/carts/:productId - deletes specific item
+ 
 
